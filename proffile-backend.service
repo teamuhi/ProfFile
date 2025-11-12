@@ -1,0 +1,81 @@
+# SystemD Service File for ProfFile Backend
+# 
+# Installation:
+#   1. Copy this file to /etc/systemd/system/
+#      sudo cp proffile-backend.service /etc/systemd/system/
+#   
+#   2. Reload systemd daemon
+#      sudo systemctl daemon-reload
+#   
+#   3. Enable service (start on boot)
+#      sudo systemctl enable proffile-backend
+#   
+#   4. Start service
+#      sudo systemctl start proffile-backend
+#   
+#   5. Check status
+#      sudo systemctl status proffile-backend
+#
+# Commands:
+#   Start:   sudo systemctl start proffile-backend
+#   Stop:    sudo systemctl stop proffile-backend
+#   Restart: sudo systemctl restart proffile-backend
+#   Status:  sudo systemctl status proffile-backend
+#   Logs:    sudo journalctl -u proffile-backend -f
+
+[Unit]
+Description=ProfFile Backend Service
+Documentation=https://github.com/your-username/proffile
+After=network.target
+Wants=network-online.target
+
+[Service]
+# Service type
+Type=simple
+
+# User and group to run as
+User=proffile
+Group=proffile
+
+# Working directory
+WorkingDirectory=/var/www/proffile/backend
+
+# Environment file (contains environment variables)
+EnvironmentFile=/var/www/proffile/backend/.env
+
+# Command to execute
+ExecStart=/usr/bin/node /var/www/proffile/backend/server.js
+
+# Restart policy
+Restart=always
+RestartSec=10
+
+# Standard output and error handling
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=proffile-backend
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/www/proffile/backend/logs /var/www/proffile/backend/temp /var/www/proffile/backend/templates
+
+# Resource limits
+LimitNOFILE=65536
+LimitNPROC=4096
+
+# Memory limit (adjust as needed)
+MemoryLimit=2G
+
+# CPU quota (100% = 1 CPU core, 200% = 2 cores)
+# CPUQuota=200%
+
+# Graceful shutdown
+KillMode=mixed
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

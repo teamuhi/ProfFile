@@ -1,0 +1,26 @@
+.settings-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  gap: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.settings-content h2 {
+  transform: translateY(-130px);
+  font-size: 6rem;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+}
+
+.settings-content h3 {
+  font-size: 1.3rem;
+}
+
+.settings-content .account-card {
+  transform: translateY(-120px);
+}

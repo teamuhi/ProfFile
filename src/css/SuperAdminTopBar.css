@@ -1,0 +1,47 @@
+.super-admin-topbar {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 0.5rem 1rem;
+  margin-bottom: 1.5rem;
+  z-index: 10;
+  width: max-content;
+}
+
+.sa-topbar-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f7f7f7;
+  border: none;
+  border-radius: 0.8rem;
+  padding: 0.6rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #222;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.sa-topbar-btn:hover,
+.sa-topbar-btn:focus {
+  background: #ececec;
+  color: #222;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.sa-topbar-btn.active {
+  background: linear-gradient(90deg, #7f7fd5 0%, #86a8e7 50%, #f7b26a 100%);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(127,127,213,0.15);
+}

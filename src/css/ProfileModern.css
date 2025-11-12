@@ -1,0 +1,414 @@
+/* Modern Profile Additional Styles */
+
+/* Subjects and Sections Grid Styling */
+body.user-dark-theme .subjects-grid,
+body.user-dark-theme .sections-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+body.user-dark-theme .subjects-header,
+body.user-dark-theme .sections-header {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr;
+  gap: 16px;
+  padding: 12px 16px;
+  background: #252525;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #fff;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+body.user-dark-theme .sections-header {
+  grid-template-columns: 4.5fr 1fr;
+}
+
+body.user-dark-theme .subjects-row,
+body.user-dark-theme .sections-row {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr;
+  gap: 16px;
+  padding: 16px;
+  background: rgb(68, 66, 66);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+body.user-dark-theme .sections-row {
+  grid-template-columns: 4fr 1fr;
+}
+
+body.user-dark-theme .subjects-row:hover,
+body.user-dark-theme .sections-row:hover {
+  border-color: #ca4d4d;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+}
+
+body.user-dark-theme .subject-cell,
+body.user-dark-theme .section-cell {
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+body.user-dark-theme .subjects-add-row,
+body.user-dark-theme .sections-add-row {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+  border: 2px dashed #5f5f5f;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+body.user-dark-theme .subjects-add-row:hover,
+body.user-dark-theme .sections-add-row:hover {
+  border-color: #c7c7c7;
+}
+
+body.user-dark-theme .add-subject-btn,
+body.user-dark-theme .add-section-btn {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+}
+
+body.user-dark-theme .add-subject-btn:hover,
+body.user-dark-theme .add-section-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+/* Modal Styling Updates */
+body.user-dark-theme .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+body.user-dark-theme .modal-content {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  min-width: 400px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  transform: scale(0.95);
+  animation: modalAppear 0.2s ease forwards;
+}
+
+@keyframes modalAppear {
+  to {
+    transform: scale(1);
+  }
+}
+
+body.user-dark-theme .modal-content h3 {
+  margin: 0 0 20px 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 1em;
+}
+
+body.user-dark-theme .modal-content select {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 24px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+}
+
+body.user-dark-theme .modal-content select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+body.user-dark-theme .modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Fix for existing styles */
+body.user-dark-theme .profile-upper-part,
+body.user-dark-theme .profile-mid-part {
+  display: none; /* Hide old sections that might still be rendered */
+}
+
+/* Override old grid styles */
+body.user-dark-theme .grid-container,  
+body.user-dark-theme .grid-header-row,
+body.user-dark-theme .grid-row {
+  display: none; /* Hide old grid system */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Modern Profile Additional Styles */
+
+/* Subjects and Sections Grid Styling */
+body.user-light-theme .subjects-grid,
+body.user-light-theme .sections-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+body.user-light-theme .subjects-header,
+body.user-light-theme .sections-header {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr;
+  gap: 16px;
+  padding: 12px 16px;
+  background: #ffc2c2;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #111;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+body.user-light-theme .sections-header {
+  grid-template-columns: 4.5fr 1fr;
+}
+
+body.user-light-theme .subjects-row,
+body.user-light-theme .sections-row {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr;
+  gap: 16px;
+  padding: 16px;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+body.user-light-theme .sections-row {
+  grid-template-columns: 4fr 1fr;
+}
+
+body.user-light-theme .subjects-row:hover,
+body.user-light-theme .sections-row:hover {
+  border-color: #667eea;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+}
+
+body.user-light-theme .subject-cell,
+body.user-light-theme .section-cell {
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+body.user-light-theme .subjects-add-row,
+body.user-light-theme .sections-add-row {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+  border: 2px dashed #5f5f5f;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+body.user-light-theme .subjects-add-row:hover,
+body.user-light-theme .sections-add-row:hover {
+  border-color: #c7c7c7;
+}
+
+body.user-light-theme .add-subject-btn,
+body.user-light-theme .add-section-btn {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+}
+
+body.user-light-theme .add-subject-btn:hover,
+body.user-light-theme .add-section-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+/* Modal Styling Updates */
+body.user-light-theme .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+body.user-light-theme .modal-content {
+  background: white;
+  border-radius: 16px;
+  min-width: 400px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  transform: scale(0.95);
+  animation: modalAppear 0.2s ease forwards;
+}
+
+@keyframes modalAppear {
+  to {
+    transform: scale(1);
+  }
+}
+
+body.user-light-theme .modal-content h3 {
+  padding: 0.5em;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222;
+  background-color: rgb(253, 194, 194);
+  margin-bottom: 1em;
+}
+
+body.user-light-theme .modal-content select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  margin-bottom: 24px;
+  background: white;
+}
+
+body.user-light-theme .modal-content select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+body.user-light-theme .modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+/* Fix for existing styles */
+body.user-light-theme .profile-upper-part,
+body.user-light-theme .profile-mid-part {
+  display: none; /* Hide old sections that might still be rendered */
+}
+
+/* Override old grid styles */
+body.user-light-theme .grid-container,  
+body.user-light-theme .grid-header-row,
+body.user-light-theme .grid-row {
+  display: none; /* Hide old grid system */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .profile-header-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .profile-avatar-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+  
+  .profile-stats {
+    justify-content: center;
+  }
+  
+  .academic-cards-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .info-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .subjects-header,
+  .subjects-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .sections-header,
+  .sections-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .subject-cell,
+  .section-cell {
+    text-align: center;
+    padding: 8px;
+  }
+  
+  .modal-content {
+    margin: 20px;
+    min-width: auto;
+    width: calc(100% - 40px);
+  }
+}

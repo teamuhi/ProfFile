@@ -1,0 +1,366 @@
+.dynamic-looping-config {
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.dynamic-looping-config h2 {
+  margin-top: 0;
+  color: #333;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dynamic-looping-config .subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.no-looping-groups {
+  padding: 20px;
+  background: #f0f0f0;
+  border-radius: 6px;
+  text-align: center;
+  color: #999;
+}
+
+/* Looping Group Card */
+.looping-group-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Group Header */
+.group-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  align-items: start;
+}
+
+.group-title-section,
+.group-limit-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.group-title-section label,
+.group-limit-section label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.group-title-section input,
+.group-limit-section input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.group-title-section input:focus,
+.group-limit-section input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.group-title-section small,
+.group-limit-section small {
+  color: #999;
+  font-size: 12px;
+}
+
+.limit-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.limit-input-group input {
+  flex: 1;
+  max-width: 100px;
+}
+
+.limit-hint {
+  color: #666;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.btn-remove-group {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  margin-top: 28px;
+}
+
+.btn-remove-group:hover {
+  background: #d32f2f;
+}
+
+/* Fields Configuration */
+.group-fields {
+  margin-bottom: 20px;
+}
+
+.group-fields h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.fields-table {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.fields-header {
+  display: grid;
+  grid-template-columns: 120px 1fr 150px 120px;
+  gap: 0;
+  background: #f5f5f5;
+  border-bottom: 2px solid #e0e0e0;
+  padding: 12px;
+  font-weight: 600;
+  color: #333;
+  font-size: 13px;
+}
+
+.col-field-name,
+.col-display-name,
+.col-data-type,
+.col-required {
+  padding: 0 10px;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 150px 120px;
+  gap: 0;
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.field-row:last-child {
+  border-bottom: none;
+}
+
+.field-row:hover {
+  background: #fafafa;
+}
+
+.field-name-badge {
+  display: inline-block;
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: 'Courier New', monospace;
+}
+
+.col-display-name {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.col-display-name input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.col-display-name input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.1);
+}
+
+.col-display-name small {
+  color: #999;
+  font-size: 11px;
+}
+
+.col-data-type select {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+  background: white;
+  cursor: pointer;
+}
+
+.col-data-type select:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.1);
+}
+
+.col-required {
+  display: flex;
+  justify-content: center;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #4CAF50;
+}
+
+/* Preview */
+.group-preview {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.group-preview h3 {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.preview-table {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.preview-header {
+  display: grid;
+  gap: 1px;
+  background: #f0f0f0;
+  padding: 1px;
+}
+
+.preview-header .preview-cell {
+  background: #f0f0f0;
+  padding: 10px;
+  font-weight: 600;
+  color: #333;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.required-star {
+  color: #f44336;
+  font-weight: bold;
+}
+
+.preview-row {
+  display: grid;
+  gap: 1px;
+  background: #f0f0f0;
+  padding: 1px;
+}
+
+.preview-cell {
+  background: white;
+  padding: 8px;
+}
+
+.preview-cell input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.preview-cell input:disabled {
+  background: #f5f5f5;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.preview-note {
+  margin: 0;
+  color: #999;
+  font-size: 12px;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .group-header {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-remove-group {
+    margin-top: 0;
+  }
+
+  .fields-header,
+  .field-row {
+    grid-template-columns: 100px 1fr 120px 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .fields-header,
+  .field-row {
+    grid-template-columns: 80px 1fr 100px 80px;
+    font-size: 12px;
+  }
+
+  .col-field-name,
+  .col-display-name,
+  .col-data-type,
+  .col-required {
+    padding: 0 5px;
+  }
+
+  .col-display-name input,
+  .col-data-type select {
+    font-size: 12px;
+  }
+}

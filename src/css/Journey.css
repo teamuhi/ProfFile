@@ -1,0 +1,1717 @@
+/* Journey Page Styles */
+body.user-light-theme .journey-list-container {
+  padding: 2rem;
+  min-width: 100%;
+  margin: 0 auto;
+  background: rgb(255, 237, 237);
+  min-height: calc(100vh - 80px);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  overflow: auto;
+}
+
+body.user-dark-theme .journey-list-container {
+  padding: 2rem;
+  min-width: 100%;
+  margin: 0 auto;
+  background-color: #1a1a1a;
+  min-height: calc(100vh - 80px);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  overflow: auto;
+}
+
+body.user-light-theme .journey-list-header {
+  margin-bottom: 2rem;
+}
+
+body.user-dark-theme .journey-list-header {
+  margin-bottom: 2rem;
+}
+
+body.user-light-theme .journey-list-header h1 {
+  font-size: 3rem;
+  color: #222;
+  /* background: linear-gradient(-35deg, #710117, #a20021); */
+  /* padding-block: 0.2em; */
+  border-radius: 9px;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+body.user-dark-theme .journey-list-header h1 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+/* Search Container Styles - Light Theme */
+body.user-light-theme .tracking-search-container {
+  position: relative;
+  margin-bottom: 20px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body.user-light-theme .tracking-search-input {
+  width: 100%;
+  padding: 12px 40px 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #333;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+body.user-light-theme .tracking-search-input:focus {
+  outline: none;
+  border-color: #a20021;
+  box-shadow: 0 0 0 4px rgba(162, 0, 33, 0.1), 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+body.user-light-theme .tracking-search-input::placeholder {
+  color: #999;
+}
+
+body.user-light-theme .tracking-search-container .clear-search-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #999;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: all 0.2s ease;
+  border-radius: 4px;
+}
+
+body.user-light-theme .tracking-search-container .clear-search-btn:hover {
+  color: #a20021;
+  background-color: rgba(162, 0, 33, 0.05);
+}
+
+/* Search Container Styles - Dark Theme */
+body.user-dark-theme .tracking-search-container {
+  position: relative;
+  margin-bottom: 20px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body.user-dark-theme .tracking-search-input {
+  width: 100%;
+  padding: 12px 40px 12px 16px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #2a2a2a;
+  color: #fff;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.user-dark-theme .tracking-search-input:focus {
+  outline: none;
+  border-color: #a20021;
+  box-shadow: 0 0 0 4px rgba(162, 0, 33, 0.2), 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+body.user-dark-theme .tracking-search-input::placeholder {
+  color: #888;
+}
+
+body.user-dark-theme .tracking-search-container .clear-search-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: all 0.2s ease;
+  border-radius: 4px;
+}
+
+body.user-dark-theme .tracking-search-container .clear-search-btn:hover {
+  color: #a20021;
+  background-color: rgba(162, 0, 33, 0.1);
+}
+
+body.user-light-theme .journey-list-header p {
+  color: #666;
+  font-size: 1rem;
+  text-align: center;
+}
+
+body.user-dark-theme .journey-list-header p {
+  color: #d1d1d1;
+  font-size: 1rem;
+}
+
+/* Filter Tabs */
+body.user-light-theme .filter-tabs {
+  display: flex;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+body.user-dark-theme .filter-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+body.user-light-theme .filter-tab {
+  padding: 0.75rem 1.5rem;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #666;
+  transition: all 0.3s ease;
+}
+
+body.user-dark-theme .filter-tab {
+  padding: 0.75rem 1.5rem;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #d1d1d1;
+  transition: all 0.3s ease;
+}
+
+body.user-light-theme .filter-tab:hover {
+  color: #333;
+  background-color: #f5f5f5;
+}
+
+body.user-dark-theme .filter-tab:hover {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+body.user-light-theme .filter-tab.active {
+  color: #c62828;
+  border-bottom-color: #c62828;
+  font-weight: 500;
+}
+
+body.user-dark-theme .filter-tab.active {
+  color: #ef5350;
+  border-bottom-color: #ef5350;
+  font-weight: 500;
+}
+
+/* Journey Cards */
+body.user-light-theme .journey-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.2em;
+}
+
+body.user-dark-theme .journey-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.2em;
+}
+
+body.user-light-theme .journey-overview .journey-card {
+  background: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 1.2em;
+  width: 300px;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+body.user-light-theme .journey-overview .info-card {
+  background: #ffe4e490;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body.user-light-theme .journey-list .journey-card {
+  background: #fff;
+  border: 1px solid #f77272;
+  border-radius: 8px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+body.user-dark-theme .journey-card {
+  background: #333;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.user-light-theme .journey-card:hover {
+  transform: translateY(-2px);
+  border-color: #c62828;
+}
+
+body.user-dark-theme .journey-card:hover {
+  box-shadow: 0 4px 12px rgba(239, 83, 80, 0.3);
+  transform: translateY(-2px);
+  border-color: #ef5350;
+}
+
+body.user-light-theme .journey-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin-bottom: 1.5em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+body.user-dark-theme .journey-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+body.user-light-theme .journey-card-header h3 {
+  font-size: 1.25rem;
+  color: #333;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+body.user-dark-theme .journey-card-header h3 {
+  font-size: 1.25rem;
+  color: #fff;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+body.user-light-theme .status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+body.user-dark-theme .status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+body.user-light-theme .status-badge.in-progress {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+body.user-dark-theme .status-badge.in-progress {
+  background-color: rgba(198, 40, 40, 0.2);
+  color: #ef5350;
+}
+
+body.user-light-theme .status-badge.completed {
+  background-color: #ffebee;
+  color: #91ff00;
+}
+
+body.user-dark-theme .status-badge.completed {
+  background-color: rgba(244, 67, 54, 0.2);
+  color: #6bef50;
+}
+
+body.user-light-theme .journey-card-body {
+  margin-bottom: 1rem;
+}
+
+body.user-dark-theme .journey-card-body {
+  margin-bottom: 1rem;
+}
+
+body.user-light-theme .journey-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+body.user-dark-theme .journey-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+body.user-light-theme .info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+body.user-dark-theme .info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+body.user-light-theme .info-label {
+  color: #666;
+  font-weight: 500;
+}
+
+body.user-dark-theme .info-label {
+  color: #d1d1d1;
+  font-weight: 500;
+}
+
+body.user-light-theme .info-value {
+  color: #333;
+}
+
+body.user-dark-theme .info-value {
+  color: #fff;
+}
+
+body.user-light-theme .journey-card-footer {
+  text-align: right;
+}
+
+body.user-dark-theme .journey-card-footer {
+  text-align: right;
+}
+
+body.user-light-theme .btn-view {
+  background: none;
+  border: none;
+  color: #c62828;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+}
+
+body.user-dark-theme .btn-view {
+  background: none;
+  border: none;
+  color: #ef5350;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+}
+
+body.user-light-theme .btn-view:hover {
+  color: #b71c1c;
+}
+
+body.user-dark-theme .btn-view:hover {
+  color: #e57373;
+}
+
+/* Empty and Loading States */
+body.user-light-theme .loading-state {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+body.user-dark-theme .loading-state {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+body.user-light-theme .empty-state h3 {
+  font-size: 1.5rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+body.user-dark-theme .empty-state h3 {
+  font-size: 1.5rem;
+  color: #d1d1d1;
+  margin-bottom: 0.5rem;
+}
+
+body.user-light-theme .empty-state p {
+  color: #999;
+}
+
+body.user-dark-theme .empty-state p {
+  color: #888;
+}
+
+/* Journey Detail Styles */
+body.user-light-theme .journey-detail-container {
+  padding: 2rem;
+  min-width: 100%;
+  margin: 0 auto;
+  background-color: #fff;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  min-height: calc(100vh - 80px);
+  overflow: auto;
+}
+
+body.user-dark-theme .journey-detail-container {
+  padding: 2rem;
+  min-width: 100%;
+  margin: 0 auto;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  background-color: #1a1a1a;
+  min-height: calc(100vh - 80px);
+  overflow: auto;
+}
+
+body.user-light-theme .journey-detail-header {
+  margin-bottom: 2rem;
+}
+
+body.user-dark-theme .journey-detail-header {
+  margin-bottom: 2rem;
+}
+
+body.user-light-theme .journey-detail-container .btn-back {
+  background: linear-gradient(135deg, #c62828 0%, #d32f2f 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+body.user-dark-theme .journey-detail-container .btn-back {
+  background: linear-gradient(135deg, #c62828 0%, #d32f2f 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+body.user-light-theme .journey-detail-container .btn-back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(198, 40, 40, 0.3);
+}
+
+body.user-dark-theme .journey-detail-container .btn-back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(198, 40, 40, 0.3);
+}
+
+body.user-light-theme .journey-detail-header h1 {
+  font-size: 1.5rem;
+  color: #fff;
+  padding: 0.7em;
+  padding-left: 1.2em;
+  border-radius: 8px;
+  margin: 0;
+  background-color: #a62424;
+}
+
+body.user-dark-theme .journey-detail-header h1 {
+  font-size: 1.5rem;
+  color: #fff;
+  padding: 0.7em;
+  margin: 0;
+  background-color: #a62424;
+}
+
+body.user-light-theme .journey-detail-content {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+body.user-dark-theme .journey-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Journey Overview */
+body.user-light-theme .journey-overview,
+body.user-dark-theme .journey-overview {
+  display: grid;
+  gap: 1.5rem;
+}
+
+
+
+body.user-dark-theme .journey-card {
+  background: #333;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+body.user-light-theme .journey-card h3 {
+  font-size: 1rem;
+  color: #333;
+}
+
+body.user-dark-theme .journey-card h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+body.user-light-theme .status-display,
+body.user-dark-theme .status-display {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+body.user-light-theme .journey-info-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+  background: white;
+  border: 1px solid #f77272;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+body.user-light-theme .journey-info-card:hover{
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+  border-color: #c62828;
+}
+
+body.user-dark-theme .journey-info-card {
+  background: #333;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+body.user-dark-theme .journey-info-card:hover{
+  box-shadow: 0 4px 12px rgba(239, 83, 80, 0.3);
+  transform: translateY(-2px);
+  border-color: #ef5350;
+}
+
+body.user-light-theme .journey-info-card h3 {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  padding: 0.5em;
+  background-color: #ffa600;
+  border-radius: 6px;
+  color: #333;
+}
+
+body.user-dark-theme .journey-info-card h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+body.user-light-theme .info-grid,
+body.user-dark-theme .info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.4rem;
+}
+
+body.user-light-theme .info-item,
+body.user-dark-theme .info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+body.user-light-theme .info-item .label {
+  font-size: 0.875rem;
+  color: #666;
+  font-weight: 500;
+}
+
+body.user-dark-theme .info-item .label {
+  font-size: 0.875rem;
+  color: #d1d1d1;
+  font-weight: 500;
+}
+
+body.user-light-theme .info-item .value {
+  font-size: 1rem;
+  color: #333;
+}
+
+body.user-dark-theme .info-item .value {
+  font-size: 1rem;
+  color: #fff;
+}
+
+/* Journey Actions */
+body.user-light-theme .journey-detail-content .journey-actions {
+  border: 1px solid #f77272;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+body.user-dark-theme .journey-detail-content .journey-actions {
+  background: #333;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+body.user-light-theme .journey-actions h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+body.user-dark-theme .journey-actions h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+body.user-light-theme .action-buttons,
+body.user-dark-theme .action-buttons {
+  display: flex;
+  gap: 0.6em;
+  flex-wrap: wrap;
+}
+
+body.user-light-theme .btn-action {
+  background: linear-gradient(135deg, #c62828 0%, #d32f2f 100%);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+body.user-light-theme .btn-action:hover {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px #cf29295e;
+}
+
+body.user-dark-theme .btn-action {
+  background: linear-gradient(135deg, #c62828 0%, #d32f2f 100%);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+body.user-dark-theme .btn-action:hover {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px #cf29295e;
+}
+
+body.user-light-theme .btn-add-step {
+  background-color: #c62828;
+  color: white;
+}
+
+body.user-dark-theme .btn-add-step {
+  background-color: #c62828;
+  color: white;
+}
+
+body.user-light-theme .btn-add-step:hover:not(:disabled) {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px #cf29295e;
+}
+
+body.user-dark-theme .btn-add-step:hover:not(:disabled) {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px #cf29295e;
+}
+
+body.user-light-theme .btn-complete {
+  background-color: #c62828;
+  color: white;
+}
+
+body.user-dark-theme .btn-complete {
+  background-color: #c62828;
+  color: white;
+}
+
+body.user-light-theme .btn-complete:hover:not(:disabled) {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px #cf29295e;
+}
+
+body.user-dark-theme .btn-complete:hover:not(:disabled) {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px #cf29295e;
+}
+
+body.user-light-theme .btn-action:disabled,
+body.user-dark-theme .btn-action:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Form Modal */
+body.user-light-theme .form-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+body.user-dark-theme .form-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Journey Step Form Modal Content - Enhanced Design */
+body.user-light-theme .journey-step-form-content {
+  background: linear-gradient(135deg, #ffffff 0%, #fef5f5 100%);
+  border-radius: 12px;
+  width: 90%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 12px 40px rgba(198, 40, 40, 0.15), 0 4px 16px rgba(0, 0, 0, 0.1);
+  animation: modalFadeIn 0.3s ease-out;
+}
+
+body.user-dark-theme .journey-step-form-content {
+  background: linear-gradient(135deg, #2a2a2a 0%, #1f1f1f 100%);
+  border-radius: 12px;
+  width: 90%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 12px 40px rgba(239, 83, 80, 0.2), 0 4px 16px rgba(0, 0, 0, 0.5);
+  border: 2px solid rgba(239, 83, 80, 0.2);
+  animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+body.user-light-theme .form-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.8rem 2rem;
+  border-bottom: 2px solid rgba(198, 40, 40, 0.1);
+  background: rgb(175, 45, 45);
+  border-radius: 12px 12px 0 0;
+}
+
+body.user-dark-theme .form-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.8rem 2rem;
+  border-bottom: 2px solid rgba(239, 83, 80, 0.2);
+  background: linear-gradient(135deg, rgba(239, 83, 80, 0.08) 0%, transparent 100%);
+  border-radius: 12px 12px 0 0;
+}
+
+body.user-light-theme .form-modal-header h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+body.user-light-theme .form-modal-header h3::before {
+  content: "📝";
+  font-size: 1.6rem;
+}
+
+body.user-dark-theme .form-modal-header h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+body.user-dark-theme .form-modal-header h3::before {
+  content: "📝";
+  font-size: 1.6rem;
+}
+
+body.user-light-theme .btn-close {
+  background: rgba(198, 40, 40, 0.05);
+  border: 1px solid rgba(198, 40, 40, 0.1);
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #fff;
+  padding: 0;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 300;
+  line-height: 1;
+}
+
+body.user-dark-theme .btn-close {
+  background: rgba(239, 83, 80, 0.1);
+  border: 1px solid rgba(239, 83, 80, 0.2);
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #ef5350;
+  padding: 0;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 300;
+  line-height: 1;
+}
+
+body.user-light-theme .btn-close:hover {
+  background: rgba(198, 40, 40, 0.1);
+  border-color: rgba(198, 40, 40, 0.2);
+}
+
+body.user-dark-theme .btn-close:hover {
+  background: rgba(239, 83, 80, 0.2);
+  border-color: rgba(239, 83, 80, 0.3);
+}
+
+body.user-light-theme .journey-step-form-content form,
+body.user-dark-theme .journey-step-form-content form {
+  padding: 2rem;
+}
+
+body.user-light-theme .form-group,
+body.user-dark-theme .form-group {
+  margin-bottom: 1.8rem;
+}
+
+body.user-light-theme .form-group label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  color: #c62828;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+body.user-dark-theme .form-group label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  color: #ef5350;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+body.user-light-theme .journey-detail-container .form-group input,
+body.user-light-theme .journey-detail-container .form-group textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: white;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+body.user-light-theme .journey-list-container .form-group input:focus,
+body.user-light-theme .journey-list-container .form-group textarea:focus {
+  outline: none;
+  border-color: #c62828;
+  box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.1);
+}
+
+body.user-dark-theme .journey-list-container .form-group input,
+body.user-dark-theme .journey-list-container .form-group textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #3a3a3a;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+body.user-dark-theme .journey-list-container .form-group input:focus,
+body.user-dark-theme .journey-list-container .form-group textarea:focus {
+  outline: none;
+  border-color: #ef5350;
+  box-shadow: 0 0 0 3px rgba(239, 83, 80, 0.15);
+}
+
+body.user-light-theme .journey-list-container .form-group input[type="file"],
+body.user-dark-theme .journey-list-container .form-group input[type="file"] {
+  width: 100%;
+  padding: 0.8rem;
+  cursor: pointer;
+  border: 2px dashed rgba(198, 40, 40, 0.3);
+  border-radius: 8px;
+  background: rgba(198, 40, 40, 0.02);
+  transition: all 0.3s ease;
+}
+
+body.user-light-theme .journey-list-container .form-group input[type="file"]:hover {
+  border-color: #c62828;
+  background: rgba(198, 40, 40, 0.05);
+}
+
+body.user-dark-theme .journey-list-container .form-group input[type="file"]:hover {
+  border-color: #ef5350;
+  background: rgba(239, 83, 80, 0.08);
+}
+
+/* Remove duplicate focus styles as they're already defined above */
+
+body.user-dark-theme .form-group input:focus,
+body.user-dark-theme .form-group textarea:focus {
+  outline: none;
+  border-color: #ef5350;
+  box-shadow: 0 0 0 3px rgba(239, 83, 80, 0.1);
+}
+
+body.user-light-theme .image-preview {
+  margin-top: 1rem;
+  border: 2px solid rgba(198, 40, 40, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 100%;
+  max-height: 250px;
+  display: flex;
+  justify-content: center;
+  background: rgba(198, 40, 40, 0.02);
+  padding: 0.5rem;
+}
+
+body.user-dark-theme .image-preview {
+  margin-top: 1rem;
+  border: 2px solid rgba(239, 83, 80, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 100%;
+  max-height: 250px;
+  display: flex;
+  justify-content: center;
+  background: rgba(239, 83, 80, 0.05);
+  padding: 0.5rem;
+}
+
+body.user-light-theme .image-preview img,
+body.user-dark-theme .image-preview img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+body.user-light-theme .journey-detail-container .form-actions,
+body.user-dark-theme .journey-detail-container .form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  padding-top: 1.5rem;
+  border-top: 2px solid rgba(198, 40, 40, 0.1);
+  margin-top: 1rem;
+}
+
+.journey-detail-container .btn-submit,
+.journey-detail-container .btn-cancel {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+body.user-light-theme .journey-detail-container .btn-submit {
+  background-color: #c62828;
+  color: white;
+}
+
+body.user-dark-theme .journey-detail-container .btn-submit {
+  background-color: #ef5350;
+  color: white;
+}
+
+body.user-light-theme .journey-detail-container .btn-submit:hover:not(:disabled) {
+  background-color: #b71c1c;
+}
+
+body.user-dark-theme .journey-detail-container .btn-submit:hover:not(:disabled) {
+  background-color: #ef5350;
+}
+
+body.user-light-theme .journey-detail-container .btn-cancel {
+  background: linear-gradient(135deg, #c62828 0%, #d32f2f 100%);
+  color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+body.user-dark-theme .journey-detail-container .btn-cancel {
+  background-color: #444;
+  color: #fff;
+  transition: all 0.2s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+body.user-light-theme .journey-detail-container .btn-cancel:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #be2727 0%, #c12626 100%);
+}
+
+body.user-dark-theme .journey-detail-container .btn-cancel:hover:not(:disabled) {
+  background: linear-gradient(135deg, #a82222 0%, #a62424 100%);
+}
+
+body.user-light-theme .btn-submit:disabled,
+body.user-light-theme .btn-cancel:disabled,
+body.user-dark-theme .btn-submit:disabled,
+body.user-dark-theme .btn-cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Journey Timeline */
+body.user-light-theme .journey-detail-content .journey-timeline {
+  border: 1px solid #f77272;
+  border-radius: 8px;
+  padding: 1.5rem;
+  flex: 1;
+  overflow-y: auto;
+  max-height: 70vh;
+}
+
+body.user-dark-theme .journey-timeline {
+  background: #333;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+body.user-light-theme .journey-timeline h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  padding-block: 1em;
+  padding-inline: 1.5em;
+  color: #222;
+  border-radius: 8px;
+  background-color: #ffa600;
+}
+
+body.user-dark-theme .journey-timeline h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+}
+
+body.user-light-theme .timeline,
+body.user-dark-theme .timeline {
+  position: relative;
+  padding-left: 3rem;
+}
+
+body.user-light-theme .timeline::before {
+  content: '';
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #e0e0e0;
+}
+
+body.user-dark-theme .timeline::before {
+  content: '';
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+body.user-light-theme .timeline-item,
+body.user-dark-theme .timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+body.user-light-theme .timeline-item:last-child,
+body.user-dark-theme .timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Journey Timeline */
+body.user-light-theme .timeline-marker {
+  position: absolute;
+  left: -2.5rem;
+  width: 2rem;
+  height: 2rem;
+  background: #c62828;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body.user-dark-theme .timeline-marker {
+  position: absolute;
+  left: -2.5rem;
+  width: 2rem;
+  height: 2rem;
+  background: #ef5350;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.user-light-theme .timeline-item.completion .timeline-marker {
+  background: #b71c1c;
+}
+
+body.user-dark-theme .timeline-item.completion .timeline-marker {
+  background: #d32f2f;
+  color: white;
+}
+
+body.user-light-theme .step-header h4 {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #333;
+}
+
+body.user-dark-theme .step-header h4 {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #fff;
+}
+
+body.user-light-theme .step-date {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+body.user-dark-theme .step-date {
+  font-size: 0.875rem;
+  color: #d1d1d1;
+}
+
+body.user-light-theme .step-description {
+  margin: 0.5rem 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+body.user-dark-theme .step-description {
+  margin: 0.5rem 0;
+  color: #d1d1d1;
+  line-height: 1.5;
+}
+
+body.user-light-theme .empty-timeline {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #999;
+}
+
+body.user-dark-theme .empty-timeline {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #888;
+}
+
+body.user-light-theme .timeline-item.completion .timeline-marker .step-icon {
+  font-size: 1rem;
+}
+
+body.user-dark-theme .timeline-item.completion .timeline-marker .step-icon {
+  font-size: 1rem;
+}
+
+body.user-light-theme .timeline-content {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  max-width: 600px;
+  width: 100%;
+}
+
+body.user-dark-theme .timeline-content {
+  background: #444;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 1rem;
+  max-width: 600px;
+  width: 100%;
+}
+
+body.user-light-theme .step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+body.user-dark-theme .step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+body.user-light-theme .step-image {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 1rem;
+  border-radius: 4px;
+  gap: 0.5em;
+  max-width: 100%;
+  max-height: 320px;
+}
+
+body.user-dark-theme .step-image {
+  margin-top: 1rem;
+  border-radius: 4px;
+  overflow: hidden;
+  max-width: 100%;
+  max-height: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+body.user-light-theme .step-image img,
+body.user-dark-theme .step-image img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+
+/* Journey PDF Link Styles */
+body.user-light-theme .journey-pdf-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.2rem;
+  background: linear-gradient(135deg, rgba(198, 40, 40, 0.08) 0%, rgba(198, 40, 40, 0.04) 100%);
+  border: 2px solid #c6282833;
+  border-radius: 10px;
+  margin-top: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+body.user-light-theme .journey-pdf-link:hover {
+  background: linear-gradient(135deg, rgba(198, 40, 40, 0.12) 0%, rgba(198, 40, 40, 0.06) 100%);
+  border-color: rgba(198, 40, 40, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(198, 40, 40, 0.15);
+}
+
+body.user-dark-theme .journey-pdf-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.2rem;
+  background: linear-gradient(135deg, rgba(239, 83, 80, 0.12) 0%, rgba(239, 83, 80, 0.06) 100%);
+  border: 2px solid rgba(239, 83, 80, 0.25);
+  border-radius: 10px;
+  margin-top: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+body.user-dark-theme .journey-pdf-link:hover {
+  background: linear-gradient(135deg, rgba(239, 83, 80, 0.18) 0%, rgba(239, 83, 80, 0.08) 100%);
+  border-color: rgba(239, 83, 80, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(239, 83, 80, 0.2);
+}
+
+body.user-light-theme .journey-pdf-link .attachment-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+body.user-dark-theme .journey-pdf-link .attachment-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+body.user-light-theme .journey-pdf-link a {
+  color: #c62828;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+body.user-light-theme .journey-pdf-link a:hover {
+  color: #b71c1c;
+  text-decoration: underline;
+}
+
+body.user-dark-theme .journey-pdf-link a {
+  color: #ef5350;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+body.user-dark-theme .journey-pdf-link a:hover {
+  color: #e57373;
+  text-decoration: underline;
+}
+
+/* Error Message */
+body.user-light-theme .error-message {
+  background-color: #ffebee;
+  border: 1px solid #ef5350;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+body.user-dark-theme .error-message {
+  background-color: rgba(244, 67, 54, 0.2);
+  border: 1px solid #ef5350;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+body.user-light-theme .error-message p {
+  margin: 0;
+  color: #c62828;
+}
+
+body.user-dark-theme .error-message p {
+  margin: 0;
+  color: #ef5350;
+}
+
+/* View Toggle Button - Light Theme */
+body.user-light-theme .journey-filters .view-toggle-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+body.user-light-theme .view-toggle-btn {
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(135deg, #a20021, #710117);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(162, 0, 33, 0.2);
+}
+
+body.user-light-theme .view-toggle-btn:hover {
+  background: linear-gradient(135deg, #8a001c, #5f0114);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(162, 0, 33, 0.3);
+}
+
+body.user-light-theme .view-toggle-btn:active {
+  transform: scale(0.98);
+}
+
+/* View Toggle Button - Dark Theme */
+body.user-dark-theme .journey-filters .view-toggle-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+body.user-dark-theme .view-toggle-btn {
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(135deg, #ef5350, #c62828);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(239, 83, 80, 0.2);
+}
+
+body.user-dark-theme .view-toggle-btn:hover {
+  background: linear-gradient(135deg, #f44336, #b71c1c);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(239, 83, 80, 0.3);
+}
+
+body.user-dark-theme .view-toggle-btn:active {
+  transform: scale(0.98);
+}
+
+/* Table View - Light Theme */
+body.user-light-theme .journey-table-container {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+body.user-light-theme .journey-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+body.user-light-theme .journey-table thead {
+  background: linear-gradient(135deg, #a20021, #710117);
+  color: white;
+}
+
+body.user-light-theme .journey-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-bottom: 2px solid #8a001c;
+}
+
+body.user-light-theme .journey-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s ease;
+}
+
+body.user-light-theme .journey-table tbody tr:hover {
+  background-color: #fff5f5;
+}
+
+body.user-light-theme .journey-table td {
+  padding: 1rem;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+body.user-light-theme .journey-table .journey-name {
+  font-weight: 500;
+  color: #222;
+}
+
+body.user-light-theme .journey-table .btn-view-table {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #a20021, #710117);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+body.user-light-theme .journey-table .btn-view-table:hover {
+  background: linear-gradient(135deg, #8a001c, #5f0114);
+  transform: translateY(-1px);
+}
+
+/* Table View - Dark Theme */
+body.user-dark-theme .journey-table-container {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+body.user-dark-theme .journey-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #2a2a2a;
+}
+
+body.user-dark-theme .journey-table thead {
+  background: linear-gradient(135deg, #ef5350, #c62828);
+  color: white;
+}
+
+body.user-dark-theme .journey-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-bottom: 2px solid #b71c1c;
+}
+
+body.user-dark-theme .journey-table tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background-color 0.2s ease;
+}
+
+body.user-dark-theme .journey-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+body.user-dark-theme .journey-table td {
+  padding: 1rem;
+  color: #e0e0e0;
+  font-size: 0.9rem;
+}
+
+body.user-dark-theme .journey-table .journey-name {
+  font-weight: 500;
+  color: #fff;
+}
+
+body.user-dark-theme .journey-table .btn-view-table {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #ef5350, #c62828);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+body.user-dark-theme .journey-table .btn-view-table:hover {
+  background: linear-gradient(135deg, #f44336, #b71c1c);
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .journey-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-tabs {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .filter-tab {
+    border-bottom: 1px solid #e0e0e0;
+    border-left: 3px solid transparent;
+  }
+
+  .filter-tab.active {
+    border-bottom-color: #e0e0e0;
+    border-left-color: #1a73e8;
+  }
+
+  .journey-table-container {
+    overflow-x: scroll;
+  }
+
+  .journey-table {
+    min-width: 800px;
+  }
+}

@@ -1,0 +1,347 @@
+/* Log Details Modal */
+.log-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.log-modal-content {
+  background: var(--background-color, #fff);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.log-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid var(--border-color, #e0e0e0);
+}
+
+.log-modal-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-color, #333);
+}
+
+.log-modal-close {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: var(--text-secondary, #666);
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.log-modal-close:hover {
+  color: var(--text-color, #333);
+}
+
+.log-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.log-section {
+  margin-bottom: 32px;
+}
+
+.log-section:last-child {
+  margin-bottom: 0;
+}
+
+.log-section h3 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-color, #333);
+  border-bottom: 2px solid var(--primary-color, #2196F3);
+  padding-bottom: 8px;
+}
+
+.log-section-error h3 {
+  color: #d32f2f;
+  border-bottom-color: #d32f2f;
+}
+
+.log-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.log-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.log-detail-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.log-detail-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-secondary, #666);
+  letter-spacing: 0.5px;
+}
+
+.log-detail-value {
+  font-size: 14px;
+  color: var(--text-color, #333);
+  word-break: break-word;
+}
+
+.log-endpoint-value {
+  font-family: 'Courier New', monospace;
+  background: var(--code-background, #f5f5f5);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.log-id-value {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: var(--text-secondary, #666);
+}
+
+.log-code-block {
+  margin-top: 12px;
+}
+
+.log-code-block h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary, #666);
+}
+
+.log-code-block pre {
+  background: var(--code-background, #f5f5f5);
+  border: 1px solid var(--border-color, #e0e0e0);
+  border-radius: 6px;
+  padding: 16px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-color, #333);
+  margin: 0;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.error-text {
+  color: #d32f2f !important;
+}
+
+.log-modal-footer {
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-color, #e0e0e0);
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-close-modal {
+  padding: 10px 24px;
+  background: var(--primary-color, #2196F3);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-close-modal:hover {
+  background: var(--primary-hover, #1976D2);
+}
+
+/* Badge Styles */
+.log-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.log-badge-info {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.log-badge-warn {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.log-badge-error {
+  background: #ffebee;
+  color: #d32f2f;
+}
+
+.log-badge-debug {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.method-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.method-get {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.method-post {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.method-put {
+  background: #fff3e0;
+  color: #ef6c00;
+}
+
+.method-patch {
+  background: #fce4ec;
+  color: #c2185b;
+}
+
+.method-delete {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.status-2xx {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-3xx {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-4xx {
+  background: #fff3e0;
+  color: #ef6c00;
+}
+
+.status-5xx {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.role-badge.sadmin,
+.role-badge.admin {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.role-badge.user {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+/* Dark Mode Support */
+[data-theme="dark"] .log-modal-content {
+  background: #1e1e1e;
+}
+
+[data-theme="dark"] .log-modal-header,
+[data-theme="dark"] .log-modal-footer {
+  border-color: #333;
+}
+
+[data-theme="dark"] .log-modal-header h2,
+[data-theme="dark"] .log-section h3,
+[data-theme="dark"] .log-detail-value {
+  color: #e0e0e0;
+}
+
+[data-theme="dark"] .log-detail-label,
+[data-theme="dark"] .log-code-block h4 {
+  color: #999;
+}
+
+[data-theme="dark"] .log-code-block pre {
+  background: #2a2a2a;
+  border-color: #333;
+  color: #e0e0e0;
+}
+
+[data-theme="dark"] .log-endpoint-value {
+  background: #2a2a2a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .log-modal-content {
+    max-width: 100%;
+    max-height: 100vh;
+    border-radius: 0;
+  }
+
+  .log-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .log-modal-header,
+  .log-modal-body,
+  .log-modal-footer {
+    padding: 16px;
+  }
+}

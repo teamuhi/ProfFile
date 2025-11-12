@@ -1,0 +1,363 @@
+/* Animated Document Panel Styles */
+.animated-document-panel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Floating Background Dots */
+.floating-dots {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.dot {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  animation: float-around 15s ease-in-out infinite;
+}
+
+.dot-1 {
+  width: 80px;
+  height: 80px;
+  top: 10%;
+  left: 15%;
+  animation-delay: 0s;
+}
+
+.dot-2 {
+  width: 60px;
+  height: 60px;
+  top: 60%;
+  left: 70%;
+  animation-delay: 2s;
+}
+
+.dot-3 {
+  width: 40px;
+  height: 40px;
+  top: 80%;
+  left: 20%;
+  animation-delay: 4s;
+}
+
+.dot-4 {
+  width: 100px;
+  height: 100px;
+  top: 30%;
+  left: 80%;
+  animation-delay: 1s;
+}
+
+.dot-5 {
+  width: 50px;
+  height: 50px;
+  top: 50%;
+  left: 10%;
+  animation-delay: 3s;
+}
+
+@keyframes float-around {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translate(20px, -20px) scale(1.1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translate(-15px, 15px) scale(0.9);
+    opacity: 0.4;
+  }
+  75% {
+    transform: translate(10px, 25px) scale(1.05);
+    opacity: 0.45;
+  }
+}
+
+/* Document Characters Container */
+.document-characters {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 20px;
+  z-index: 1;
+  padding: 40px;
+  perspective: 1000px;
+}
+
+/* Individual Document Character */
+.document-character {
+  position: relative;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+  animation: gentle-bob 3s ease-in-out infinite;
+}
+
+.document-character:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: brightness(1.1);
+  z-index: 10;
+}
+
+/* Excited state when button is hovered */
+.document-character.excited {
+  animation: jump-excited 0.6s ease-in-out infinite;
+}
+
+@keyframes gentle-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes jump-excited {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  25% {
+    transform: translateY(-20px) scale(1.05) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-15px) scale(1.08) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-20px) scale(1.05) rotate(5deg);
+  }
+}
+
+/* Document Body */
+.document-body {
+  position: relative;
+  width: 120px;
+  height: 160px;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+/* Document Colors */
+.doc-purple .document-body {
+  background: linear-gradient(135deg, #6B46C1 0%, #553C9A 100%);
+  animation-delay: 0s;
+}
+
+.doc-dark .document-body {
+  background: linear-gradient(135deg, #2D3748 0%, #1A202C 100%);
+  animation-delay: 0.5s;
+}
+
+.doc-orange .document-body {
+  background: linear-gradient(135deg, #F6AD55 0%, #ED8936 100%);
+  animation-delay: 1s;
+  width: 140px;
+  height: 180px;
+}
+
+.doc-yellow .document-body {
+  background: linear-gradient(135deg, #ECC94B 0%, #D69E2E 100%);
+  animation-delay: 1.5s;
+  width: 130px;
+  height: 170px;
+}
+
+/* Document Lines (text simulation) */
+.document-lines {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.line {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+  width: 100%;
+}
+
+.line.short {
+  width: 60%;
+}
+
+/* Document Fold (top corner) */
+.document-fold {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 25px 25px 0;
+  border-color: transparent rgba(255, 255, 255, 0.2) transparent transparent;
+}
+
+/* Document Face (eyes) */
+.document-face {
+  position: absolute;
+  top: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.eyes {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.eye {
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pupil {
+  width: 12px;
+  height: 12px;
+  background: #1A202C;
+  border-radius: 50%;
+  transition: transform 0.1s ease-out;
+  position: relative;
+}
+
+.pupil::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: white;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+}
+
+/* Hover effects for individual documents */
+.doc-purple:hover .document-body {
+  transform: rotate(-3deg);
+}
+
+.doc-dark:hover .document-body {
+  transform: rotate(3deg);
+}
+
+.doc-orange:hover .document-body {
+  transform: rotate(-2deg) scale(1.02);
+}
+
+.doc-yellow:hover .document-body {
+  transform: rotate(2deg) scale(1.02);
+}
+
+/* Excited animations add bouncing effect to eyes */
+.document-character.excited .eye {
+  animation: eye-bounce 0.6s ease-in-out infinite;
+}
+
+@keyframes eye-bounce {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+/* Add slight shadow pulse when excited */
+.document-character.excited .document-body {
+  animation: shadow-pulse 0.6s ease-in-out infinite;
+}
+
+@keyframes shadow-pulse {
+  0%, 100% {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .document-characters {
+    gap: 15px;
+    padding: 30px;
+  }
+
+  .document-body {
+    width: 100px;
+    height: 140px;
+  }
+
+  .doc-orange .document-body {
+    width: 120px;
+    height: 160px;
+  }
+
+  .doc-yellow .document-body {
+    width: 110px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .document-characters {
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .document-body {
+    width: 80px;
+    height: 110px;
+    padding: 10px;
+  }
+
+  .doc-orange .document-body {
+    width: 95px;
+    height: 130px;
+  }
+
+  .doc-yellow .document-body {
+    width: 88px;
+    height: 120px;
+  }
+
+  .eye {
+    width: 18px;
+    height: 18px;
+  }
+
+  .pupil {
+    width: 9px;
+    height: 9px;
+  }
+
+  .eyes {
+    gap: 15px;
+  }
+}

@@ -1,0 +1,615 @@
+/* Template Form Styles */
+body.user-light-theme .template-form-container {
+  padding: 2em 2em 10em 2em;
+  background: #ffffff;
+  max-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+body.user-light-theme .template-form-container .template-form-header {
+  margin-top: 1.5em;
+  text-align: center;
+  padding: 2em;
+  background-color: #9c1616;
+  border-radius: 10px;
+}
+
+
+body.user-light-theme .template-form-container .template-form {
+  padding: 2em;
+  background-color: #fff;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+  margin-top: 1em;
+  border-radius: 12px;
+  width: 100%;
+}
+
+body.user-light-theme .template-form-container .template-title {
+  font-size: 2rem;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+  font-weight: 700;
+  color: #fff;
+}
+
+body.user-light-theme .template-form-header .template-description {
+  font-size: 1rem;
+  text-align: center;
+  color: #ddd;
+  font-weight: 500;
+}
+
+/* Form Categories */
+body.user-light-theme .template-form-container .form-category {
+  margin-bottom: 30px;
+  background: #fff7f7;
+  border-radius: 8px;
+  padding: 1.5em;
+  border: 1px solid #b14141;
+}
+
+body.user-light-theme .template-form-container .category-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #222;
+  display: flex;
+  border-radius: 10px;
+  padding: 1em 1em 1em 1.3em;
+  background-color: #ffae00;
+  border-bottom: 1px solid #d1d5db;
+}
+
+body.user-light-theme .template-form-container .category-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1em;
+  
+
+}
+
+/* Form Fields */
+body.user-light-theme .template-form-container .form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 1em;
+}
+
+body.user-light-theme .template-form-container .field-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  display: flex;
+  padding-left: 0.5em;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.2s ease;
+}
+
+body.user-light-theme .template-form-container .required {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+body.user-light-theme .template-form-container .field-description {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Form Inputs */
+body.user-light-theme .template-form-container .form-input,
+body.user-light-theme .template-form-container .form-textarea,
+body.user-light-theme .template-form-container .form-select {
+  padding: 0.9em 1em;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+body.user-light-theme .template-form-container .form-input:focus,
+body.user-light-theme .template-form-container .form-textarea:focus,
+body.user-light-theme .template-form-container .form-select:focus {
+  outline: none;
+  border-color: #ff9914;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  transform: translateY(-1px);
+}
+
+body.user-light-theme .template-form-container .form-input:focus ~ .field-label {
+  transform: translateY(-1px);
+}
+
+
+body.user-light-theme .template-form-container .form-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+body.user-light-theme .template-form-container .form-select {
+  cursor: pointer;
+}
+
+/* Form Actions */
+body.user-light-theme .template-form-container .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+body.user-light-theme .template-form-container .submit-button {
+  color: white;
+  background: #b91133;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 150px;
+}
+
+
+body.user-light-theme .template-form-container .submit-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+body.user-light-theme .template-form-container .reset-button {
+  color: #fff;
+  background: #b91133;
+  border: 1px solid #fff;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 150px;
+}
+
+
+body.user-light-theme .template-form-container .reset-button:disabled {
+  background: #f9fafb;
+  color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+body.user-light-theme .template-form-container .download-button {
+  color: white;
+  background: #b91133;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 150px;
+}
+
+
+body.user-light-theme .template-form-container .download-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Error and Success Banners */
+body.user-light-theme .template-form-container .form-error-banner,
+body.user-light-theme .template-form-container .form-success-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+body.user-light-theme .template-form-container .form-error-banner {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+}
+
+body.user-light-theme .template-form-container .form-success-banner {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #16a34a;
+}
+
+body.user-light-theme .template-form-container .error-icon,
+body.user-light-theme .template-form-container .success-icon {
+  font-size: 16px;
+}
+
+body.user-light-theme .template-form-container .form-error {
+  text-align: center;
+  color: #dc2626;
+  font-size: 16px;
+  padding: 40px 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Template Form Styles */
+body.user-dark-theme .template-form-container {
+  padding: 2em 10em;
+  background: #212121;
+  border-radius: 8px;
+  min-height: 100vh;
+}
+
+body.user-dark-theme .template-form-container .template-form-header {
+  margin-top: 1.5em;
+  margin-bottom: 3em;
+  text-align: center;
+}
+
+
+body.user-dark-theme .template-form-container .template-form {
+  padding: 2em;
+  background-color: #252525;
+  overflow-y: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+body.user-dark-theme .template-form-container .template-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.2);
+
+}
+
+body.user-dark-theme .template-description {
+  font-size: 1rem;
+  color: #eeeeee;
+  text-align: center;
+  font-weight: 300;
+}
+
+/* Form Categories */
+body.user-dark-theme .template-form-container .form-category {
+  margin-bottom: 30px;
+  background: #292929;
+  border-radius: 8px;
+  padding: 1.5em;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+body.user-dark-theme .template-form-container .category-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  border-radius: 10px;
+  padding: 1em 1em 1em 1.3em;
+  background-color: #861919;
+}
+
+body.user-dark-theme .template-form-container .category-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1em;
+  
+
+}
+
+/* Form Fields */
+body.user-dark-theme .template-form-container .form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 1em;
+}
+
+body.user-dark-theme .template-form-container .field-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fff;
+  display: flex;
+  padding-left: 0.5em;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.2s ease;
+}
+
+body.user-dark-theme .template-form-container .required {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+body.user-dark-theme .template-form-container .field-description {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Form Inputs */
+body.user-dark-theme .template-form-container .form-input,
+body.user-dark-theme .template-form-container .form-textarea,
+body.user-dark-theme .template-form-container .form-select {
+  padding: 0.9em 1em;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  font-size: 14px;
+  color: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: #333;
+  transition: all 0.2s ease;
+}
+
+body.user-dark-theme .template-form-container .form-input:focus,
+body.user-dark-theme .template-form-container .form-textarea:focus,
+body.user-dark-theme .template-form-container .form-select:focus {
+  outline: none;
+  border-color: #ff9914;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  transform: translateY(-1px);
+}
+
+body.user-dark-theme .template-form-container .form-input:focus ~ .field-label {
+  transform: translateY(-1px);
+}
+
+
+body.user-dark-theme .template-form-container .form-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+body.user-dark-theme .template-form-container .form-select {
+  cursor: pointer;
+}
+
+/* Form Actions */
+body.user-dark-theme .template-form-container .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+body.user-dark-theme .template-form-container .submit-button {
+  color: white;
+  background: #b91133;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 150px;
+}
+
+
+body.user-dark-theme .template-form-container .submit-button:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+  transform: none;
+}
+
+body.user-dark-theme .template-form-container .reset-button {
+  color: #fff;
+  background: #b91133;
+  border: 1px solid #4b5563;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 150px;
+}
+
+
+body.user-dark-theme .template-form-container .reset-button:disabled {
+  background: #1f2937;
+  color: #6b7280;
+  cursor: not-allowed;
+  transform: none;
+}
+
+body.user-dark-theme .template-form-container .download-button {
+  color: white;
+  background: #b91133;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 150px;
+}
+
+
+body.user-dark-theme .template-form-container .download-button:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+  transform: none;
+}
+/*
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+*/
+
+/* Error and Success Banners */
+body.user-dark-theme .template-form-container .form-error-banner,
+body.user-dark-theme .template-form-container .form-success-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+body.user-dark-theme .template-form-container .form-error-banner {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+}
+
+body.user-dark-theme .template-form-container .form-success-banner {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #16a34a;
+}
+
+body.user-dark-theme .template-form-container .error-icon,
+body.user-dark-theme .template-form-container .success-icon {
+  font-size: 16px;
+}
+
+body.user-dark-theme .template-form-container .form-error {
+  text-align: center;
+  color: #dc2626;
+  font-size: 16px;
+  padding: 40px 20px;
+}
+
+/* Responsive Design for Buttons */
+@media (max-width: 768px) {
+  body.user-light-theme .template-form-container .form-actions,
+  body.user-dark-theme .template-form-container .form-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  body.user-light-theme .template-form-container .submit-button,
+  body.user-light-theme .template-form-container .reset-button,
+  body.user-light-theme .template-form-container .download-button,
+  body.user-dark-theme .template-form-container .submit-button,
+  body.user-dark-theme .template-form-container .reset-button,
+  body.user-dark-theme .template-form-container .download-button {
+    width: 100%;
+    min-width: unset;
+  }
+}
+
+/* Toast Notification Styles - Light Theme */
+body.user-light-theme .toast-notification {
+  position: fixed;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid rgba(175, 76, 76, 0.4);
+  color: #7d2e2e;
+  padding: 16px 24px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  z-index: 10000;
+  transition: all 0.5s cubic-bezier(.4,0,.2,1);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+body.user-light-theme .toast-notification ion-icon {
+  font-size: 18px;
+  color: #7d2e2e;
+}
+
+body.user-light-theme .toast-notification.show {
+  top: 32px;
+  opacity: 1;
+}
+
+/* Toast Notification Styles - Dark Theme */
+body.user-dark-theme .toast-notification {
+  position: fixed;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border: 1px solid #af4c4c66;
+  color: #c78181;
+  padding: 16px 24px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  z-index: 10000;
+  transition: all 0.5s cubic-bezier(.4,0,.2,1);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(15px);
+}
+
+body.user-dark-theme .toast-notification ion-icon {
+  font-size: 18px;
+  color: #c78181;
+}
+
+body.user-dark-theme .toast-notification.show {
+  top: 32px;
+  opacity: 1;
+}
+
+
+
+
+
+

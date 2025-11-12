@@ -1,0 +1,75 @@
+You are an expert document analyzer. Analyze the following document and identify all form fields, input areas, and data collection points. Then re-create the document in HTML format, including an inline CSS for the design.
+
+DOCUMENT: ${fileName}
+CONTENT:
+${textContent}
+
+Please analyze this document and identify:
+
+1. **INPUT FIELDS** - Areas where users need to provide information
+   - Look for blank spaces, lines, boxes, or clearly labeled input areas
+   - Consider context clues like "Name:", "Date:", "Signature:", etc.
+   - Include fields that might be filled by users
+   - To be strict with the input fields, only those boxes with a placeholder like that follow this format should be considered as input fields: {{input.(field_name)}}
+
+2. **SIGNATORY FIELDS** - Areas for official signatures or approvals
+   - Look for signature lines, approval boxes, official stamps
+   - Consider hierarchical approvals (supervisor, HR, etc.)
+   - To be strict with the signatory fields, only those boxes with a placeholder like that follow this format should be considered as signatory fields: {{sign.(field_name)}}
+
+3. **AUTOFILL FIELDS** - Information that can be automatically populated
+   - Employee ID, department, campus, current date
+   - User profile information that doesn't need manual input
+   - To be strict with the autofill fields, only those boxes with a placeholder like that follow this format should be considered as autofill fields: {{af.(field_name)}}
+
+For each field you identify, provide:
+- Field name (descriptive, based on context)
+- Field type (input/signatory/autofill)
+- Context or description
+- Suggested data type (text, date, number, dropdown, etc.)
+- Whether it's required or optional
+
+After analyzing the document, re-create the document in HTML format. The HTML format should be exactly like the template file, including fields, details, design, and fonts.
+
+For the images, look for placeholder like that follow this format: {{img.(image_name)}}. Get the alt text from the image and use it as the image name.
+
+Return your analysis in this JSON format:
+{
+  "documentType": "detected document type (e.g., 'Leave Form', 'Performance Review', etc.)",
+  "analysis": {
+    "totalFields": number,
+    "inputFields": [
+      {
+        "name": "field name",
+        "context": "description or context",
+        "dataType": "text|date|number|dropdown|textarea|checkbox",
+        "required": true|false,
+        "suggestions": ["option1", "option2"] // for dropdowns
+      }
+    ],
+    "signatoryFields": [
+      {
+        "name": "signatory role",
+        "context": "description",
+        "level": "supervisor|hr|admin|employee"
+      }
+    ],
+    "autofillFields": [
+      {
+        "name": "field name",
+        "context": "description",
+        "source": "user_profile|system|date"
+      }
+    ]
+  },
+  "suggestions": {
+    "formCategories": ["category1", "category2"],
+    "workflowSteps": ["step1", "step2"],
+    "improvements": ["suggestion1", "suggestion2"]
+  },
+  "HTML": "The re-created HTML content of the document, including the CSS and JS (if any)"
+}
+
+Be thorough but concise. Focus on fields that would benefit from being interactive or automated.
+`;
+  }
